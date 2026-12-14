@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+  <defs>
+    <linearGradient id="rtAdminBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080d1a"/>
+      <stop offset="100%" stop-color="#05070e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#rtAdminBg)"/>
+
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="270" height="900" fill="#0b1122"/>
+  <line x1="270" y1="0" x2="270" y2="900" stroke="rgba(255,255,255,0.08)"/>
+
+  <rect x="28" y="30" width="38" height="38" rx="10" fill="rgba(56,189,248,0.16)" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="47" y="55" text-anchor="middle" font-family="monospace" font-weight="700" font-size="15" fill="#38bdf8">R30</text>
+  <text x="80" y="48" font-family="sans-serif" font-weight="700" font-size="18" fill="#f8fafc">RankThirty</text>
+  <text x="80" y="66" font-family="monospace" font-size="11" fill="#64748b">DIRECTORY ADMIN</text>
+
+  <rect x="20" y="108" width="230" height="44" rx="10" fill="rgba(56,189,248,0.14)" stroke="rgba(56,189,248,0.35)"/>
+  <circle cx="44" cy="130" r="5" fill="#38bdf8"/>
+  <text x="62" y="135" font-family="sans-serif" font-weight="600" font-size="14" fill="#f8fafc">Agency Approvals</text>
+
+  <text x="40" y="188" font-family="sans-serif" font-size="14" fill="#94a3b8">Featured Rankings</text>
+  <text x="40" y="232" font-family="sans-serif" font-size="14" fill="#94a3b8">Category Taxonomy</text>
+  <text x="40" y="276" font-family="sans-serif" font-size="14" fill="#94a3b8">Review Moderation</text>
+  <text x="40" y="320" font-family="sans-serif" font-size="14" fill="#94a3b8">Search Indexing</text>
+  <text x="40" y="364" font-family="sans-serif" font-size="14" fill="#94a3b8">API Health &amp; Logs</text>
+
+  <!-- Header -->
+  <rect x="270" y="0" width="1170" height="78" fill="rgba(15,21,35,0.65)"/>
+  <line x1="270" y1="78" x2="1440" y2="78" stroke="rgba(255,255,255,0.08)"/>
+  <text x="310" y="46" font-family="sans-serif" font-weight="700" font-size="20" fill="#f8fafc">Listing Moderation &amp; Ranking Controls</text>
+
+  <rect x="1088" y="22" width="316" height="34" rx="17" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.35)"/>
+  <text x="1246" y="43" text-anchor="middle" font-family="monospace" font-size="11" font-weight="600" fill="#38bdf8">ADMIN PREVIEW SLOT • REPLACE WITH SCREENSHOT</text>
+
+  <!-- KPI Row -->
+  <rect x="310" y="108" width="256" height="122" rx="14" fill="rgba(17,24,39,0.85)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="334" y="142" font-family="monospace" font-size="12" fill="#94a3b8">VERIFIED AGENCIES</text>
+  <text x="334" y="184" font-family="sans-serif" font-weight="700" font-size="30" fill="#f8fafc">340+</text>
+  <text x="334" y="210" font-family="monospace" font-size="11" fill="#34d399">Indexed in MySQL</text>
+
+  <rect x="590" y="108" width="256" height="122" rx="14" fill="rgba(17,24,39,0.85)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="614" y="142" font-family="monospace" font-size="12" fill="#94a3b8">PENDING SUBMISSIONS</text>
+  <text x="614" y="184" font-family="sans-serif" font-weight="700" font-size="30" fill="#fbbf24">12</text>
+  <text x="614" y="210" font-family="monospace" font-size="11" fill="#fbbf24">Awaiting Review</text>
+
+  <rect x="870" y="108" width="256" height="122" rx="14" fill="rgba(17,24,39,0.85)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="894" y="142" font-family="monospace" font-size="12" fill="#94a3b8">FEATURED SLOTS</text>
+  <text x="894" y="184" font-family="sans-serif" font-weight="700" font-size="30" fill="#38bdf8">30</text>
+  <text x="894" y="210" font-family="monospace" font-size="11" fill="#94a3b8">Top Ranked Tier</text>
+
+  <rect x="1150" y="108" width="254" height="122" rx="14" fill="rgba(17,24,39,0.85)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="1174" y="142" font-family="monospace" font-size="12" fill="#94a3b8">VALIDATED REVIEWS</text>
+  <text x="1174" y="184" font-family="sans-serif" font-weight="700" font-size="30" fill="#34d399">1,842</text>
+  <text x="1174" y="210" font-family="monospace" font-size="11" fill="#94a3b8">Anti-spam Checked</text>
+
+  <!-- Main Table -->
+  <rect x="310" y="256" width="1094" height="608" rx="16" fill="rgba(17,24,39,0.85)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="338" y="298" font-family="sans-serif" font-weight="700" font-size="17" fill="#f8fafc">Agency Submission &amp; Ranking Queue</text>
+
+  <rect x="334" y="324" width="1046" height="42" rx="8" fill="rgba(255,255,255,0.03)"/>
+  <text x="356" y="350" font-family="monospace" font-size="12" fill="#64748b">LISTING ID</text>
+  <text x="500" y="350" font-family="monospace" font-size="12" fill="#64748b">AGENCY NAME</text>
+  <text x="770" y="350" font-family="monospace" font-size="12" fill="#64748b">CATEGORY</text>
+  <text x="990" y="350" font-family="monospace" font-size="12" fill="#64748b">RANK TIER</text>
+  <text x="1190" y="350" font-family="monospace" font-size="12" fill="#64748b">ACTION</text>
+
+  <!-- Rows -->
+  <line x1="334" y1="436" x2="1380" y2="436" stroke="rgba(255,255,255,0.06)"/>
+  <text x="356" y="408" font-family="monospace" font-size="13" fill="#38bdf8">#RT-301</text>
+  <text x="500" y="408" font-family="sans-serif" font-size="14" fill="#f8fafc">Apex Cloud Systems</text>
+  <text x="770" y="408" font-family="sans-serif" font-size="14" fill="#94a3b8">Web &amp; API Dev</text>
+  <text x="990" y="408" font-family="monospace" font-size="13" fill="#fbbf24">Featured #1</text>
+  <rect x="1190" y="389" width="118" height="28" rx="14" fill="rgba(16,185,129,0.14)" stroke="rgba(16,185,129,0.35)"/>
+  <text x="1249" y="407" text-anchor="middle" font-family="monospace" font-size="11" fill="#34d399">PUBLISHED</text>
+
+  <line x1="334" y1="508" x2="1380" y2="508" stroke="rgba(255,255,255,0.06)"/>
+  <text x="356" y="480" font-family="monospace" font-size="13" fill="#38bdf8">#RT-302</text>
+  <text x="500" y="480" font-family="sans-serif" font-size="14" fill="#f8fafc">Skyline SaaS Partners</text>
+  <text x="770" y="480" font-family="sans-serif" font-size="14" fill="#94a3b8">Cloud &amp; DevOps</text>
+  <text x="990" y="480" font-family="monospace" font-size="13" fill="#94a3b8">Standard</text>
+  <rect x="1190" y="461" width="118" height="28" rx="14" fill="rgba(245,158,11,0.14)" stroke="rgba(245,158,11,0.35)"/>
+  <text x="1249" y="479" text-anchor="middle" font-family="monospace" font-size="11" fill="#fbbf24">APPROVE</text>
+
+  <line x1="334" y1="580" x2="1380" y2="580" stroke="rgba(255,255,255,0.06)"/>
+  <text x="356" y="552" font-family="monospace" font-size="13" fill="#38bdf8">#RT-303</text>
+  <text x="500" y="552" font-family="sans-serif" font-size="14" fill="#f8fafc">Nova Digital Labs</text>
+  <text x="770" y="552" font-family="sans-serif" font-size="14" fill="#94a3b8">B2B Marketing</text>
+  <text x="990" y="552" font-family="monospace" font-size="13" fill="#fbbf24">Featured #2</text>
+  <rect x="1190" y="533" width="118" height="28" rx="14" fill="rgba(16,185,129,0.14)" stroke="rgba(16,185,129,0.35)"/>
+  <text x="1249" y="551" text-anchor="middle" font-family="monospace" font-size="11" fill="#34d399">PUBLISHED</text>
+
+  <line x1="334" y1="652" x2="1380" y2="652" stroke="rgba(255,255,255,0.06)"/>
+  <text x="356" y="624" font-family="monospace" font-size="13" fill="#38bdf8">#RT-304</text>
+  <text x="500" y="624" font-family="sans-serif" font-size="14" fill="#f8fafc">PixelCraft Engineering</text>
+  <text x="770" y="624" font-family="sans-serif" font-size="14" fill="#94a3b8">UI/UX &amp; Frontend</text>
+  <text x="990" y="624" font-family="monospace" font-size="13" fill="#94a3b8">Standard</text>
+  <rect x="1190" y="605" width="118" height="28" rx="14" fill="rgba(56,189,248,0.14)" stroke="rgba(56,189,248,0.35)"/>
+  <text x="1249" y="623" text-anchor="middle" font-family="monospace" font-size="11" fill="#38bdf8">VERIFYING</text>
+
+  <rect x="334" y="758" width="1046" height="76" rx="12" fill="rgba(5,7,14,0.65)" stroke="rgba(255,255,255,0.07)"/>
+  <text x="362" y="791" font-family="monospace" font-size="13" fill="#94a3b8">Swap this preview with your real admin panel screenshot:</text>
+  <text x="362" y="815" font-family="monospace" font-size="13" fill="#38bdf8">assets/images/rankthirty-admin.png  (update data-src in index.html)</text>
+</svg>
